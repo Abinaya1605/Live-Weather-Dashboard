@@ -1,0 +1,141 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    color: white;
+    padding: 25px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.container > p {
+    color: #d5e6f5;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 70%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    background: #00a8ff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0077cc;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#status {
+    margin: 15px;
+    font-size: 16px;
+    color: #ffe082;
+}
+
+#currentWeather {
+    background: rgba(255,255,255,0.15);
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+#currentWeather h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.temperature {
+    font-size: 42px;
+    font-weight: bold;
+    margin: 15px;
+}
+
+#forecastTitle {
+    margin: 30px 0 15px;
+}
+
+#forecast {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.forecast-card {
+    background: rgba(255,255,255,0.15);
+    padding: 15px 8px;
+    border-radius: 12px;
+}
+
+.forecast-card h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.forecast-card p {
+    margin: 8px 0;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 25px 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    input, button {
+        width: 100%;
+    }
+
+    #forecast {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

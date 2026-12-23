@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🌦️ Weather Dashboard</h1>
+        <p>Check Live Weather of Any City</p>
+
+        <form id="form">
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city name"
+            >
+            <button type="submit" id="searchBtn">
+                Search
+            </button>
+        </form>
+
+        <div id="status"></div>
+
+        <div id="weather">
+            <div id="currentWeather"></div>
+
+            <h2 id="forecastTitle"></h2>
+
+            <div id="forecast"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
